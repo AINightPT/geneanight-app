@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090e18">
+  <meta name="description" content="GeneaNight — investigação genealógica familiar">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>GeneaNight</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">G<span>N</span></div>
+      <div><div class="brand">GENEA<span>NIGHT</span></div><div class="tagline">INTELIGÊNCIA GENEALÓGICA</div></div>
+      <button class="icon-btn" id="settingsBtn" aria-label="Definições">⚙</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">PROJETO FAMILIAR · PRIVADO</div>
+        <h1>Descobre de<br><em>onde vens.</em></h1>
+        <p>Uma investigação, geração a geração. Cada ligação familiar precisa de provas.</p>
+        <button class="primary-btn" id="researchBtn">⌕ &nbsp; INICIAR INVESTIGAÇÃO</button>
+        <div class="status-row"><span class="pulse"></span> Projeto pronto <span class="status-right">DADOS GUARDADOS NESTE DISPOSITIVO</span></div>
+      </section>
+
+      <section class="stats">
+        <div class="stat"><strong id="peopleCount">3</strong><span>PESSOAS</span></div>
+        <div class="stat"><strong id="confirmedCount">0</strong><span>LIGAÇÕES CONFIRMADAS</span></div>
+        <div class="stat"><strong>2</strong><span>LINHAGENS</span></div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading"><div><div class="eyebrow">AS TUAS ORIGENS</div><h2>Árvore familiar</h2></div><button class="text-btn" id="addPersonBtn">＋ Adicionar</button></div>
+        <div class="lineage-grid">
+          <article class="lineage-card paternal">
+            <div class="lineage-icon">N</div><div class="lineage-label">RAMO PATERNO</div>
+            <h3>Nogueira</h3><p>Ramo paterno</p><small>Adicionar familiar</small>
+            <div class="unknown">Avós por identificar</div>
+          </article>
+          <article class="lineage-card maternal">
+            <div class="lineage-icon">G</div><div class="lineage-label">RAMO MATERNO</div>
+            <h3>Guedes</h3><p>Ramo materno</p><small>Adicionar familiar</small>
+            <div class="unknown">Avós por identificar</div>
+          </article>
+        </div>
+        <div class="you-card"><span class="you-badge">TU</span><div><strong>Pessoa de referência</strong><small>Adicionar os teus dados no dispositivo</small></div><span class="verified-dot" title="Dados fornecidos pelo utilizador">●</span></div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading"><div><div class="eyebrow">CENTRO DE INVESTIGAÇÃO</div><h2>Ferramentas</h2></div></div>
+        <div class="tools-grid">
+          <button class="tool-card" data-panel="search"><span>⌕</span><b>Pesquisar arquivos</b><small>Registos e catálogos públicos</small></button>
+          <button class="tool-card" data-panel="documents"><span>▤</span><b>Documentos</b><small>Guardar imagens e referências</small></button>
+          <button class="tool-card" data-panel="notes"><span>✎</span><b>Notas de investigação</b><small>Pistas e histórias familiares</small></button>
+          <button class="tool-card" data-panel="report"><span>◫</span><b>Relatório</b><small>Factos, hipóteses e lacunas</small></button>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading"><div><div class="eyebrow">PRÓXIMA MISSÃO</div><h2>Primeiras pistas</h2></div></div>
+        <div class="mission">
+          <div class="mission-number">01</div><div class="mission-copy"><b>Identificar os quatro avós</b><p>Procurar os assentos de nascimento dos teus pais e confirmar a naturalidade.</p><span class="chip">POR INVESTIGAR</span></div>
+        </div>
+        <div class="notice">⚑ <span>As datas e os nomes iniciais foram fornecidos por ti. Ainda não estão confirmados por documentos oficiais.</span></div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="active" data-nav="home"><span>⌂</span>Início</button>
+      <button data-nav="tree"><span>♧</span>Árvore</button>
+      <button data-nav="archive"><span>▤</span>Arquivo</button>
+      <button data-nav="profile"><span>◉</span>Perfil</button>
+    </nav>
+  </div>
+
+  <dialog id="modal">
+    <div class="modal-head"><div><div class="eyebrow">GENEANIGHT</div><h2 id="modalTitle">Investigação</h2></div><button class="icon-btn" id="closeModal">✕</button></div>
+    <div id="modalBody"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+GENEANIGHT — PROTÓTIPO ANDROID (PWA)
+Versão 0.1 — interface inicial
+
+O QUE ESTA VERSÃO FAZ
+- Interface adaptada a telemóvel Android.
+- A versão pública começa sem nomes ou datas pessoais pré-preenchidos.
+- Separa as linhagens Nogueira e Guedes.
+- Permite adicionar familiares, notas e referências documentais.
+- Abre catálogos públicos de genealogia.
+- Guarda dados no armazenamento local do navegador.
+- Exporta os dados em JSON.
+
+O QUE AINDA NÃO FAZ
+- Não pesquisa autonomamente toda a Internet.
+- Não lê automaticamente livros manuscritos.
+- Não confirma identidades nem parentescos.
+- Não executa tarefas em segundo plano.
+Estas capacidades exigem uma fase posterior, com fontes acessíveis, OCR/IA e mecanismos de verificação.
+
+COMO ABRIR NO ANDROID
+1. É necessário alojar esta pasta num servidor HTTPS para instalar como PWA.
+2. Abre o endereço HTTPS no Chrome ou Samsung Internet.
+3. No menu do navegador escolhe "Adicionar ao ecrã inicial" ou "Instalar aplicação".
+4. Para já, podes também abrir index.html localmente, mas a instalação PWA e o funcionamento offline podem não estar disponíveis em ficheiro local.
+
+PRIVACIDADE
+Os dados introduzidos ficam no armazenamento local do navegador. Não introduzas números de identificação, moradas completas ou outros dados sensíveis. Exporta cópias de segurança em JSON.
